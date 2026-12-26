@@ -1,33 +1,33 @@
-# Mobile App Assignment
-Renan Barbosa
-11/04/2024
+# Cinema Booking
 
- ![image](https://github.com/Renandorset/68902Assign2/assets/144677047/966039fa-ada4-4772-b651-7004752cc264)
+An Android app, written in Kotlin, to browse the films showing at a cinema and choose seats. Built as a mobile development assignment in April 2024.
 
- 
- ![image](https://github.com/Renandorset/68902Assign2/assets/144677047/c24a945e-0ebd-4415-af52-0c752f890550)
-![image](https://github.com/Renandorset/68902Assign2/assets/144677047/20f3e707-48c5-4f70-8174-039b7a3bafd2)
+<p>
+  <img src="https://github.com/Renandorset/68902Assign2/assets/144677047/966039fa-ada4-4772-b651-7004752cc264" alt="Cinema Booking screenshot 1" width="220">
+  <img src="https://github.com/Renandorset/68902Assign2/assets/144677047/c24a945e-0ebd-4415-af52-0c752f890550" alt="Cinema Booking screenshot 2" width="220">
+  <img src="https://github.com/Renandorset/68902Assign2/assets/144677047/20f3e707-48c5-4f70-8174-039b7a3bafd2" alt="Cinema Booking screenshot 3" width="220">
+  <img src="https://github.com/Renandorset/68902Assign2/assets/144677047/1479b0a6-a911-4551-bbfd-9fa886f9ce99" alt="Cinema Booking screenshot 4" width="220">
+</p>
 
-![image](https://github.com/Renandorset/68902Assign2/assets/144677047/1479b0a6-a911-4551-bbfd-9fa886f9ce99)
+## What it does
 
- 
-Difficulties and challenges encountered in carrying out the project.
+- Lists films with their poster and age rating.
+- Opens a film to show its description, cast and rating.
+- Adds and removes seats, and updates the number of seats left.
+- Turns off the buttons when no seats are left or none are selected, so an invalid booking can't be made.
 
-Introduction
-This is a mobile app project based on Kotlin language, it was developed for a movie website, which was very difficult to put together, but in the end it worked.
+The films are sample data inside the app, and the seats left are random each time it starts.
 
-Challenges Faced
+## Tech stack
 
-It was quite challenging to put together this project because the book had some sim-ilar examples, but at some points they weren't working as well as they should have.
-Implementing the banks was very difficult at first, I needed to study and research a lot.
+- Kotlin, Android Views with View Binding
+- RecyclerView for the film list
+- Glide for loading posters
 
-Errors
-I was unable to manage the film data, it was giving operational errors when users selected unauthorized seats, and it was very difficult to get it right
+## What I learned
 
-Important learning
+The hardest part was managing the film data. The app first gave errors when someone selected seats that weren't available. Fixing that taught me to keep the selected seats and the seats left in step.
 
-I improved my knowledge, did a lot of research and finally managed to deal with the film data efficiently and managed to fix the seat error, thus ensuring good use for the app user.
+## Run it locally
 
-Conclusion
-There were many challenges in creating this application, however, when I realized where I was tasked, I focused my efforts on where I would actually resolve the er-rors, so I was able to create an application that guarantees good use for the user.
-
+Open the `RenanBarbosa68902` folder in Android Studio and run it on an emulator or a phone with Android 7.0 or newer.
